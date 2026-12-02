@@ -86,6 +86,10 @@ const I18N = {
 
     "philosophy.quote": "“We are not simply selling matcha. We are building a bridge between Japan's tea heritage and the people who will carry it forward — wherever in the world they may be.”",
     "philosophy.cite": "— JJ Market LLC",
+    "principles.label": "Our Principles",
+    "principles.p1": "We make our prices, product information and terms of trade clear, so every customer can decide with full information. When there is a problem or an inconvenient fact, we say so honestly.",
+    "principles.p2": "We respect our customers' time, answering inquiries, orders, requests and problems quickly and accurately — and we remove needless waiting from every decision and transaction.",
+    "principles.p3": "Rather than holding on to convention or our own convenience, we offer sensible solutions shaped to each customer's scale, use, budget and needs.",
 
     "teas.label": "Our Teas",
     "teas.title": "A curated selection,<br>direct from origin.",
@@ -192,6 +196,10 @@ const I18N = {
 
     "philosophy.quote": "「私たちは単に抹茶を販売しているのではありません。日本の茶の伝統と、それを未来へつなぐ世界中の人々との架け橋でありたいと考えています。」",
     "philosophy.cite": "— 合同会社JJ Market",
+    "principles.label": "理念",
+    "principles.p1": "価格、商品情報、取引条件を明確にし、顧客が十分な情報に基づいて意思決定できる環境を提供する。問題や不都合な事実についても誠実に伝える。",
+    "principles.p2": "顧客の時間を尊重し、問い合わせ、注文、要望、問題に迅速かつ的確に対応する。意思決定や取引における不要な待ち時間を排除する。",
+    "principles.p3": "既存の商習慣や自社の都合に固執せず、顧客ごとの事業規模、用途、予算、要望に応じた合理的な解決策を提供する。",
 
     "teas.label": "取扱商品",
     "teas.title": "産地から直接届く、<br>厳選された品揃え。",
