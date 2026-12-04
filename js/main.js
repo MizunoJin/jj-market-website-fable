@@ -154,6 +154,10 @@ const I18N = {
     "wakokoro.eyebrow": "Our Brand",
     "wakokoro.desc": "Wakokoro — “the heart of Japan.” Our retail brand brings carefully selected Japanese teas directly to tea lovers around the world, and embodies the standard of quality behind everything we export.",
     "wakokoro.cta": "Visit Wakokoro Tea ↗",
+    "ratings.jm": "800+ verified reviews",
+    "ratings.tp": "60+ reviews · Excellent",
+    "company.rating.k": "Customer Rating",
+    "company.rating.v": "4.8 / 5 on both review platforms",
 
     "company.label": "Company",
     "company.title": "Company<br>Overview",
@@ -264,6 +268,10 @@ const I18N = {
     "wakokoro.eyebrow": "自社ブランド",
     "wakokoro.desc": "「和心」— 日本のこころ。厳選した日本茶を世界中のお茶愛好家へ直接お届けする自社ブランドであり、私たちの輸出事業すべてを支える品質基準の体現でもあります。",
     "wakokoro.cta": "Wakokoro Teaを見る ↗",
+    "ratings.jm": "800件以上の購入者レビュー",
+    "ratings.tp": "60件以上のレビュー・Excellent",
+    "company.rating.k": "お客様評価",
+    "company.rating.v": "両レビューサイトで 5点中4.8",
 
     "company.label": "会社概要",
     "company.title": "会社概要",
